@@ -1,0 +1,1 @@
+Known install issue on Ubuntu based distros: you may need to create a symbolic link from /usr/bin/nodejs or /usr/bin/node or update bin/www to reflect nodejs call. This dose not fix the issue globally like adding the symbolic link does. 
